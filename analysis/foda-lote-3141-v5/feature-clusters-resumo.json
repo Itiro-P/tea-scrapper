@@ -1,0 +1,18 @@
+{
+  "embedding": "bge-m3",
+  "limiar_cosseno": 0.82,
+  "features_antes": 2115,
+  "clusters_depois": 1554,
+  "reducao_percentual": 26.5,
+  "clusters_com_mais_de_um_membro": 289,
+  "maior_cluster": 27,
+  "clusters_para_revisao": 2,
+  "similaridade_do_vizinho_mais_proximo": {
+    "0.1": 0.722,
+    "0.25": 0.762,
+    "0.5": 0.813,
+    "0.75": 0.868,
+    "0.9": 0.917
+  },
+  "aviso": "Clusters são propostas para revisão; calibre o limiar com feature-pares-limiar.csv."
+}
