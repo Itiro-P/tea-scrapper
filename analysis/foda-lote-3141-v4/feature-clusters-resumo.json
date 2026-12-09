@@ -1,0 +1,12 @@
+{
+  "limiar": 0.5,
+  "features_antes": 2039,
+  "clusters_depois": 1347,
+  "reducao_percentual": 33.9,
+  "clusters_com_mais_de_um_membro": 302,
+  "maior_cluster": 22,
+  "clusters_marcados_para_revisao": 11,
+  "features_em_cluster_unitario": 1045,
+  "apps_exatos": true,
+  "aviso": "Clusters são propostas lexicais para revisão; não validam significado."
+}

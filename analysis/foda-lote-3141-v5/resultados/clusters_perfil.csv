@@ -1,0 +1,123 @@
+﻿cluster,n_apps,DI,DISCALCULIA,DISGRAFIA,DISLEXIA,TDAH,TDC,TDL,TEA,grupo_maior_lift,lift_max,n_no_grupo
+e0003 | Dividir tarefas em etapas,37,0,1,1,1,34,3,0,3,TDAH,1.76,34
+e0006 | Criar rotinas visuais passo a passo,20,0,0,0,2,13,1,1,13,TEA,1.75,13
+e0314 | Configurar sessões de foco,10,0,0,0,0,10,0,0,0,TDAH,1.91,10
+e0022 | Dividir tarefas em subtarefas,8,0,0,0,0,8,0,0,0,TDAH,1.91,8
+e0195 | Ajustar tempo de tarefas,8,0,0,0,0,8,0,0,1,TDAH,1.91,8
+e0055 | Rastrear hábitos,8,0,0,0,0,8,0,0,1,TDAH,1.91,8
+e0123 | Registrar sentimentos,7,0,0,0,0,2,0,1,5,TEA,1.93,5
+e0088 | Bloquear aplicativos,7,0,0,1,1,6,1,1,3,DISGRAFIA,2.08,1
+e0017 | Criar rotinas estruturadas,7,0,0,0,0,4,1,0,3,TDC,1.49,1
+e0008 | Captura de tarefas por voz,7,0,0,0,0,7,0,0,1,TDAH,1.91,7
+e0060 | Comunicar emoções,7,0,0,0,3,3,2,2,5,TDC,2.98,2
+e0031 | Usar cronômetro de foco contínuo,7,0,0,0,0,7,0,0,2,TDAH,1.91,7
+e0097 | Ouvir texto em áudio,6,0,1,1,6,3,0,0,0,DISLEXIA,5.16,6
+e0020 | Facilitar início de tarefas,6,0,0,0,0,6,0,0,1,TDAH,1.91,6
+e0011 | Converter texto em fala,6,1,0,1,4,1,0,2,3,DI,6.67,1
+e0009 | Captura de pensamentos por voz,6,0,0,0,0,6,0,0,0,TDAH,1.91,6
+e0013 | Usar fonte OpenDyslexic,6,0,1,2,5,2,1,0,0,DISGRAFIA,4.85,2
+e0221 | Interface sem distrações,6,0,0,0,0,4,0,0,2,TDAH,1.27,4
+e0718 | Converter pensamentos em tarefas,6,0,0,0,0,6,0,0,0,TDAH,1.91,6
+e0856 | Dividir rotinas em tarefas menores,6,0,0,0,0,6,0,0,0,TDAH,1.91,6
+e0833 | Visualizar dia com linha do tempo,6,0,0,0,0,6,0,0,1,TDAH,1.91,6
+e0457 | Enviar lembretes adaptativos,6,0,0,0,0,6,0,0,0,TDAH,1.91,6
+e0391 | Criar rotinas com lembretes,6,0,0,0,0,4,0,1,2,TDL,1.36,1
+e0426 | Treinar memória de trabalho,6,1,1,1,3,2,1,1,1,DI,6.67,1
+e0267 | Compor frases com imagens,6,0,0,0,1,0,2,3,5,TDL,4.07,3
+e0746 | Receber feedback visual imediato,6,0,0,1,1,2,1,1,5,DISGRAFIA,2.42,1
+e0039 | Criar cartões personalizados com fotos reais,5,0,0,0,1,1,2,3,5,TDL,4.88,3
+e0032 | Adicionar símbolos personalizados,5,0,1,1,2,1,2,1,4,TDC,4.17,2
+e0396 | Evitar sobrecarga sensorial,5,1,0,0,0,3,0,2,2,DI,8.0,1
+e0478 | Receber sugestões de tarefas,5,0,0,0,0,5,0,0,0,TDAH,1.91,5
+e0586 | Ganhar recompensas por tarefas,5,0,0,0,0,4,0,0,1,TDAH,1.53,4
+e0555 | Usar exercícios de respiração,5,0,0,0,0,4,0,0,2,TDAH,1.53,4
+e0668 | Personalizar ambiente sensorial,5,0,0,0,0,1,0,1,4,TEA,2.16,4
+e0005 | Simplificar tomada de decisão,5,0,0,0,0,5,0,0,2,TDAH,1.91,5
+e0093 | Descartar distrações,5,0,0,0,0,5,0,0,1,TDAH,1.91,5
+e0044 | Timer de foco,5,0,0,0,1,4,0,0,1,TDAH,1.53,4
+e0168 | Dividir grandes tarefas,5,0,0,0,0,5,0,0,0,TDAH,1.91,5
+e0136 | Comunicar por símbolos,4,0,0,0,0,0,0,2,3,TDL,4.07,2
+e0165 | Definir rotinas diárias,4,0,0,0,0,3,0,0,2,TDAH,1.43,3
+e0034 | Registrar pensamentos rapidamente,4,0,0,0,0,4,0,0,0,TDAH,1.91,4
+e0412 | Pausar sequência de hábitos,4,0,0,0,0,4,0,0,0,TDAH,1.91,4
+e0676 | Registrar distrações ativamente,4,0,0,0,0,4,0,0,0,TDAH,1.91,4
+e0279 | Focar em um passo por vez,4,0,0,0,0,4,0,0,0,TDAH,1.91,4
+e0313 | Configurar agendas visuais,4,0,0,0,0,2,0,0,4,TEA,2.7,4
+e0147 | Receber feedback tátil,4,0,0,0,0,3,0,1,1,TDL,2.03,1
+e0212 | Evitar cegueira temporal,4,0,0,0,0,4,0,0,2,TDAH,1.91,4
+e0125 | Simplificar interface,4,1,0,0,1,4,1,1,1,DI,10.0,1
+e0064 | Receber lembretes,4,0,0,0,0,4,0,0,0,TDAH,1.91,4
+e0025 | Executar tarefas passo a passo,4,0,0,0,0,3,0,0,2,TDAH,1.43,3
+e0029 | Personalizar conteúdo com fotos,4,0,0,0,0,0,0,0,4,TEA,2.7,4
+e0023 | Exibir apenas o próximo passo,4,0,0,0,0,4,0,0,1,TDAH,1.91,4
+e0019 | Layout livre de distrações,4,0,0,0,0,2,0,0,3,TEA,2.02,3
+e0028 | Destaque de palavras na leitura,4,0,0,0,4,1,0,0,0,DISLEXIA,5.16,4
+e0033 | Priorizar tarefas automaticamente,4,0,0,0,0,3,1,0,2,TDC,2.61,1
+e0079 | Fonte para dislexia,4,0,1,0,4,1,0,0,0,DISLEXIA,5.16,4
+e0030 | Planejar dia com blocos de tempo,4,0,0,0,0,4,0,0,0,TDAH,1.91,4
+e0007 | Gravar voz familiar,4,0,0,0,0,0,1,0,3,TDC,2.61,1
+e0004 | Criar pranchas de comunicação,4,0,0,0,1,1,1,3,4,TDL,6.1,3
+e0289 | Ouvir páginas em voz alta,4,0,2,2,3,0,2,0,1,DISCALCULIA,9.23,2
+e0351 | Registrar nível de energia,4,0,1,0,1,3,1,0,1,DISCALCULIA,4.62,1
+e0473 | Mover tarefas não concluídas,4,0,0,0,0,4,0,0,0,TDAH,1.91,4
+e0236 | Reduzir movimento visual,4,0,1,1,1,3,1,0,0,DISCALCULIA,4.62,1
+e0494 | Visualizar passagem do tempo,4,0,0,0,0,4,0,0,1,TDAH,1.91,4
+e0954 | Receber lembrete até iniciar tarefa,4,0,0,0,0,4,0,0,0,TDAH,1.91,4
+e0194 | Ajustar ritmo da leitura,3,0,0,0,1,1,0,1,0,TDL,2.71,1
+e0189 | Acessar jogos sensoriais,3,0,0,0,0,1,1,0,3,TDC,3.48,1
+e0046 | Monitorar humor,3,0,0,0,0,3,0,0,0,TDAH,1.91,3
+e0037 | Criar cronogramas visuais personalizados,3,0,0,0,0,1,1,0,3,TDC,3.48,1
+e0036 | Personalizar pranchas com fotos reais,3,0,0,0,1,1,1,2,2,TDL,5.42,2
+e0091 | Criar rotina por voz,3,0,0,0,0,2,0,0,1,TDAH,1.27,2
+e0018 | Gerenciar lista de tarefas,3,0,0,0,0,3,0,0,0,TDAH,1.91,3
+e0014 | Captura rápida de ideias,3,0,0,0,0,3,0,0,0,TDAH,1.91,3
+e0012 | Criar histórias sociais,3,0,0,0,0,0,0,1,3,TDL,2.71,1
+e0027 | Ajustar velocidade e tom da voz,3,0,0,0,2,0,0,0,1,DISLEXIA,3.44,2
+e0001 | Gravar voz personalizada,3,0,0,0,1,0,0,2,3,TDL,5.42,2
+e0002 | Medir semelhança vocal,3,0,0,1,3,1,3,3,3,TDC,10.43,3
+e0175 | Rastrear energia diária,3,1,1,0,2,2,1,1,2,DI,13.33,1
+e0129 | Adiar passos sem culpa,3,0,0,0,0,3,0,0,0,TDAH,1.91,3
+e0138 | Definir metas pessoais,3,0,0,0,0,3,0,0,0,TDAH,1.91,3
+e0149 | Sugerir próxima tarefa,3,0,0,0,0,3,0,0,0,TDAH,1.91,3
+e0150 | Usar cronômetro visual,3,0,0,0,0,2,0,0,1,TDAH,1.27,2
+e0164 | Decomposição de tarefas,3,0,0,0,0,3,0,0,0,TDAH,1.91,3
+e0327 | Exibir passo único por vez,3,0,0,0,0,3,0,0,0,TDAH,1.91,3
+e0324 | Dividir projetos em partes,3,0,0,0,0,3,0,0,0,TDAH,1.91,3
+e0292 | Receber suporte para TDAH,3,0,0,0,0,3,0,0,0,TDAH,1.91,3
+e0305 | Ajustar tamanho das letras,3,0,0,2,2,0,0,0,0,DISGRAFIA,9.7,2
+e0272 | Criar tarefas recorrentes,3,0,0,0,0,3,0,0,0,TDAH,1.91,3
+e0280 | Gerenciar agenda e rotina,3,0,0,0,0,3,0,0,1,TDAH,1.91,3
+e0287 | Montar frases com cartões,3,1,0,0,0,0,2,1,2,DI,13.33,1
+e0250 | Visualizar agenda diária,3,0,0,0,0,1,0,1,2,TDL,2.71,1
+e0461 | Exibir tarefa única imediata,3,0,0,0,0,3,0,0,0,TDAH,1.91,3
+e0444 | Bloquear distrações com sons,3,0,0,0,0,3,0,0,0,TDAH,1.91,3
+e0446 | Comunicar com botões grandes,3,0,0,0,0,0,0,2,3,TDL,5.42,2
+e0449 | Criar rotinas com cronômetro,3,0,0,0,0,3,0,0,1,TDAH,1.91,3
+e0427 | Usar sons para concentração,3,0,0,1,0,2,0,0,0,DISGRAFIA,4.85,1
+e0383 | Completar tarefas atrasadas,3,0,0,0,0,3,0,0,0,TDAH,1.91,3
+e0406 | Marcar conclusão de tarefas,3,0,0,0,0,3,0,0,0,TDAH,1.91,3
+e0397 | Gerar cronograma automático,3,0,0,0,0,3,0,0,0,TDAH,1.91,3
+e0364 | Acessar leituras educativas,3,0,0,0,0,2,0,1,1,TDL,2.71,1
+e0282 | Guiar respiração regulada,3,0,0,0,0,2,0,0,1,TDAH,1.27,2
+e0558 | Visualizar progresso concreto,3,0,0,0,0,3,0,0,1,TDAH,1.91,3
+e0530 | Monitorar progresso da rotina,3,0,0,0,0,2,0,0,1,TDAH,1.27,2
+e0579 | Destaque sincronizado de texto,3,0,1,1,3,0,1,0,0,DISCALCULIA,6.15,1
+e0577 | Criar lembretes personalizados,3,0,0,0,0,3,0,0,1,TDAH,1.91,3
+e0510 | Criar agenda visual de 7 dias,3,0,0,0,0,1,0,0,2,TEA,1.8,2
+e0480 | Registrar progresso de metas,3,0,0,0,0,1,0,0,2,TEA,1.8,2
+e0722 | Enviar mensagens via pictogramas,3,0,0,0,0,0,0,0,3,TEA,2.7,3
+e0716 | Construir frases com pictogramas,3,0,0,0,1,0,1,1,3,TDC,3.48,1
+e0708 | Bloquear distrações no modo foco,3,0,0,0,0,3,0,0,1,TDAH,1.91,3
+e0629 | Aplicar sobreposições coloridas,3,0,2,2,3,0,2,0,0,DISCALCULIA,12.31,2
+e0835 | Acessar espaço sensorial relaxante,3,0,0,0,0,0,1,0,3,TDC,3.48,1
+e0852 | Definir duração do foco sem pausas,3,0,0,0,0,3,0,0,0,TDAH,1.91,3
+e0857 | Ensinar habilidades da vida diaria,3,0,0,0,0,0,0,1,3,TDL,2.71,1
+e0752 | Revisar padrões de comportamento,3,0,0,0,0,1,0,0,2,TEA,1.8,2
+e0875 | Personalizar botões de comunicação,3,0,0,0,0,1,0,1,3,TDL,2.71,1
+e0892 | Registrar eventos de comportamento,3,0,0,0,0,0,0,0,2,TEA,1.8,2
+e0970 | Usar respiração guiada para acalmar,3,0,0,0,0,3,0,0,0,TDAH,1.91,3
+e0981 | Agendar tarefas por nível de energia,3,0,0,0,0,3,0,0,0,TDAH,1.91,3
+e0995 | Dividir tarefas para reduzir pressão,3,0,0,0,0,3,0,0,0,TDAH,1.91,3
+e1025 | Visualizar tarefas em linha do tempo,3,0,0,0,0,3,0,0,0,TDAH,1.91,3
+e1086 | Acessar exercícios de regulação neural,3,0,0,0,0,3,0,0,0,TDAH,1.91,3
+e1195 | Adaptar o app às preferências sensoriais,3,0,0,0,0,1,0,0,3,TEA,2.7,3
